@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# environment
+.env
+.env.local
+
+# whatsapp session (PENTING BANGET)
+.wwebjs_auth/
+.wwebjs_cache/
+session/
+
+# logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+
+# build
+dist/
+build/
+
+# optional uploads
+uploads/
